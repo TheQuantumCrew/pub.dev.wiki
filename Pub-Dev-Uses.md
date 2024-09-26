@@ -1,0 +1,8 @@
+- Navigation: [Auto Route](https://pub.dev/packages/auto_route)
+- Riverpod: [flutter_riverpod](https://pub.dev/packages/flutter_riverpod)
+- DI Get_it injectable
+- DB: Loon,
+- L10n: arb,
+- Theme: flex theme
+- Icon: [phosphor_flutter](https://pub.dev/packages/phosphor_flutter)
+- http: Pub client api
